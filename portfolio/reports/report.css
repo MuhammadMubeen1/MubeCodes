@@ -1278,3 +1278,622 @@ tr:last-child td { border-bottom: none; }
   white-space: nowrap;
 }
 
+
+
+/* ==========================================================================
+   AI SEO Before & After Multi-Platform Performance Report Styles
+   (Perplexity AI · Google AI Overview · Google Gemini · Google AI Mode · ChatGPT)
+   ========================================================================== */
+
+.report--wide {
+  max-width: 980px;
+}
+
+.ai-exec-card {
+  background: linear-gradient(180deg, rgba(26, 159, 255, 0.09), rgba(10, 15, 24, 0.96));
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  padding: 1.65rem 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.ai-exec-card h2 {
+  margin-bottom: 0.9rem;
+  color: #ffffff;
+}
+
+.ai-exec-card p {
+  margin-bottom: 0.85rem;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.68;
+}
+
+.ai-exec-card p:last-child {
+  margin-bottom: 0;
+}
+
+.ai-exec-bullets {
+  list-style: none;
+  padding: 0 !important;
+  margin: 1.1rem 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.ai-exec-bullets li {
+  padding: 0.8rem 1rem;
+  border-radius: 0.75rem;
+  background: rgba(3, 5, 10, 0.65);
+  border: 1px solid rgba(92, 225, 255, 0.18);
+  color: #cbd5e1;
+  font-size: 0.91rem;
+  line-height: 1.55;
+}
+
+.ai-exec-bullets li strong {
+  color: var(--cyan);
+  font-weight: 700;
+}
+
+.ai-jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 2.25rem;
+}
+
+.ai-jump-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.48rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.ai-jump-nav a:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: rgba(26, 159, 255, 0.12);
+}
+
+.ai-platform-block {
+  margin-bottom: 3.25rem;
+  padding-top: 0.5rem;
+  scroll-margin-top: 3.5rem;
+}
+
+.ai-platform-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.ai-platform-header h2 {
+  margin-bottom: 0 !important;
+  font-size: 1.55rem !important;
+  color: #ffffff;
+}
+
+.ai-platform-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(92, 225, 255, 0.12);
+  border: 1px solid rgba(92, 225, 255, 0.35);
+  color: var(--cyan);
+}
+
+.ba-stage {
+  margin-bottom: 1.85rem;
+}
+
+.ba-stage__head {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.55rem;
+}
+
+.ba-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.ba-pill--before {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.45);
+  color: #fca5a5;
+}
+
+.ba-pill--after {
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.48);
+  color: #6ee7b7;
+}
+
+.ba-stage__caption {
+  color: #e2e8f0 !important;
+  font-size: 0.95rem;
+  font-weight: 400 !important;
+  margin-bottom: 0.85rem;
+  line-height: 1.55;
+}
+
+.ba-stage__caption strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Real Screenshot Image Container */
+.ba-real-shot {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.48);
+}
+
+.ba-real-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Authentic Light-Mode AI Platform Screen Frame */
+.ai-ui-window {
+  background: #ffffff;
+  color: #1f2937;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #dbe2ea;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.46);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.ai-ui-window p,
+.ai-ui-window li {
+  color: #374151;
+  font-weight: 400;
+}
+
+/* Signature Red Callout Highlight Box matching client report screenshots */
+.ai-red-box {
+  display: inline-block;
+  border: 2.5px solid #dc2626;
+  border-radius: 4px;
+  padding: 2px 6px;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.12);
+}
+
+.ai-red-box--block {
+  display: block;
+  border: 2.5px solid #dc2626;
+  border-radius: 6px;
+  padding: 8px 12px;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.1);
+}
+
+/* 1. Perplexity AI UI */
+.ppx-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 18px 0;
+  border-bottom: 1px solid #e5e7eb;
+  background: #fafafa;
+  font-size: 0.82rem;
+  color: #6b7280;
+}
+
+.ppx-tabs {
+  display: flex;
+  gap: 18px;
+}
+
+.ppx-tab {
+  padding-bottom: 9px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ppx-tab--active {
+  color: #111827;
+  font-weight: 700;
+  border-bottom: 2px solid #111827;
+}
+
+.ppx-share {
+  background: #111827;
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.ppx-body {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding: 18px 20px 22px;
+}
+
+@media (min-width: 760px) {
+  .ppx-body--split {
+    grid-template-columns: 1.55fr 0.95fr;
+  }
+}
+
+.ppx-query-bubble {
+  background: #f3f4f6;
+  border-radius: 12px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.ppx-status {
+  font-size: 0.76rem;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.ppx-heading {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 12px 0 8px;
+}
+
+.ppx-list {
+  padding-left: 1.15rem !important;
+  display: grid;
+  gap: 8px !important;
+  font-size: 0.87rem;
+}
+
+.ppx-list li strong {
+  color: #0f766e;
+}
+
+.ppx-sources-box {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #fcfcfd;
+  align-self: start;
+}
+
+.ppx-sources-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #374151;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ppx-source-item {
+  padding: 8px 0;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.78rem;
+}
+
+.ppx-source-domain {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.ppx-source-head {
+  font-weight: 600;
+  color: #1e293b;
+  margin: 2px 0;
+}
+
+.ppx-source-snip {
+  color: #64748b;
+  font-size: 0.74rem;
+  line-height: 1.4;
+}
+
+/* 2. Google AI Overview UI */
+.gai-top {
+  padding: 14px 18px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.gai-search-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.gai-logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: -0.03em;
+  color: #4285f4;
+}
+
+.gai-logo span:nth-child(1) { color: #ea4335; }
+.gai-logo span:nth-child(2) { color: #fbbc05; }
+.gai-logo span:nth-child(3) { color: #4285f4; }
+.gai-logo span:nth-child(4) { color: #34a853; }
+.gai-logo span:nth-child(5) { color: #ea4335; }
+
+.gai-searchbar {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #dfe1e5;
+  box-shadow: 0 1px 6px rgba(32, 33, 36, 0.08);
+  font-size: 0.88rem;
+  color: #202124;
+}
+
+.gai-nav-tabs {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: #5f6368;
+  overflow-x: auto;
+}
+
+.gai-nav-tabs span.is-on {
+  color: #1a73e8;
+  font-weight: 700;
+  border-bottom: 2px solid #1a73e8;
+  padding-bottom: 5px;
+}
+
+.gai-body {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  padding: 16px 20px 22px;
+  background: #f8fafd;
+}
+
+@media (min-width: 760px) {
+  .gai-body {
+    grid-template-columns: 1.55fr 0.95fr;
+  }
+}
+
+.gai-loc {
+  font-size: 0.74rem;
+  color: #5f6368;
+  margin-bottom: 6px;
+}
+
+.gai-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin-bottom: 10px;
+}
+
+.gai-sparkle {
+  color: #1a73e8;
+  font-size: 1rem;
+}
+
+.gai-highlight-text {
+  background: #d3e3fd;
+  padding: 1px 4px;
+  border-radius: 3px;
+  color: #041e49;
+  font-weight: 500;
+}
+
+.gai-local-card {
+  margin: 12px 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #dadce0;
+}
+
+.gai-local-card__meta {
+  font-size: 0.77rem;
+  color: #5f6368;
+  margin: 3px 0 8px;
+}
+
+.gai-stars {
+  color: #fbbc04;
+  font-weight: 700;
+}
+
+.gai-pills {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.gai-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid #dadce0;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #1a73e8;
+  background: #f8f9fa;
+}
+
+.gai-side-cards {
+  display: grid;
+  gap: 8px;
+  align-self: start;
+  background: #ffffff;
+  border: 1px solid #e0e6ed;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.gai-side-card {
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f1f3f4;
+  font-size: 0.76rem;
+}
+
+.gai-side-card:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.gai-side-card strong {
+  display: block;
+  color: #1a0dab;
+  font-size: 0.8rem;
+  margin: 2px 0;
+}
+
+/* 3. Google Gemini & 4. Google AI Mode UI */
+.gem-body {
+  padding: 20px 22px 24px;
+  background: #ffffff;
+}
+
+.gem-prompt-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.gem-prompt {
+  background: #f0f4f9;
+  color: #1f1f1f;
+  padding: 10px 16px;
+  border-radius: 18px 18px 4px 18px;
+  max-width: 520px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.gem-chip {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #eef2f6;
+  color: #444746;
+  font-size: 0.72rem;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+.aim-topbar {
+  display: flex;
+  gap: 16px;
+  padding: 11px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.78rem;
+  color: #5f6368;
+  background: #ffffff;
+  overflow-x: auto;
+}
+
+.aim-topbar strong {
+  color: #111827;
+  border-bottom: 2px solid #111827;
+  padding-bottom: 8px;
+  margin-bottom: -11px;
+}
+
+.aim-link {
+  color: #1a0dab !important;
+  text-decoration: underline !important;
+  font-weight: 600;
+}
+
+/* 5. ChatGPT UI */
+.gpt-body {
+  padding: 20px 22px 24px;
+  background: #ffffff;
+}
+
+.gpt-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 16px 18px;
+  background: #fcfcfd;
+  margin-top: 10px;
+}
+
+.gpt-card__tag {
+  font-size: 0.74rem;
+  color: #9ca3af;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.gpt-nap {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+  display: grid;
+  gap: 5px;
+  font-size: 0.85rem;
+  color: #111827;
+}
+
+.gpt-sources {
+  margin-top: 14px;
+  font-size: 0.8rem;
+  color: #374151;
+}
+
+.gpt-sources ol {
+  margin-top: 6px;
+  padding-left: 1.2rem !important;
+  gap: 4px !important;
+}
+
+.gpt-sources li span {
+  text-decoration: underline;
+  font-weight: 600;
+  color: #111827;
+}
